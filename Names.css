@@ -1,0 +1,27 @@
+body {
+    text-align:center ;
+ }
+
+table {
+    margin: auto;
+    border-collapse: collapse;
+    background: rgb(7, 67, 127);
+
+ }
+th,td {
+    padding: 10px 16px;
+}
+th{
+    background: #77c5c8;
+    color : #100
+}
+tr:hover{
+    scale: 6;
+}
+
+th:hover{
+    background: red;
+}
+html {
+    background-image:url(images/WIN_20250927_11_17_50_Pro.jpg) ;
+}

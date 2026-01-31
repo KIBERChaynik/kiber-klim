@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Главная страница</title>
+    <style>
+        /* Общие стили */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background-color: #f5f7fa;
+            color: #333;
+            line-height: 1.6;
+            padding-bottom: 50px;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        /* Стили для шапки и навигации */
+        header {
+            background: linear-gradient(135deg, #2c3e50 0%, #4a6491 100%);
+            color: white;
+            padding: 20px 0;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+        
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .logo {
+            font-size: 28px;
+            font-weight: 700;
+            letter-spacing: 1px;
+        }
+        
+        .logo span {
+            color: #4dc0e9;
+        }
+        
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+        
+        nav ul li {
+            margin-left: 25px;
+        }
+        
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 16px;
+            padding: 8px 15px;
+            border-radius: 4px;
+            transition: all 0.3s ease;
+        }
+        
+        nav ul li a:hover {
+            background-color: rgba(255, 255, 255, 0.15);
+            transform: translateY(-2px);
+        }
+        
+        /* Стили для основного контента */
+        .main-content {
+            padding: 40px 0;
+            text-align: center;
+        }
+        
+        .welcome-section {
+            background: white;
+            border-radius: 12px;
+            padding: 40px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+            margin-bottom: 40px;
+        }
+        
+        h1 {
+            font-size: 36px;
+            margin-bottom: 15px;
+            color: #2c3e50;
+        }
+        
+        .subtitle {
+            font-size: 18px;
+            color: #7f8c8d;
+            max-width: 700px;
+            margin: 0 auto 30px;
+        }
+        
+        /* Стили для сетки страниц */
+        .pages-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 25px;
+            margin-top: 40px;
+        }
+        
+        .page-card {
+            background: white;
+            border-radius: 10px;
+            padding: 25px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+            transition: all 0.3s ease;
+            text-align: left;
+            border-left: 4px solid #4a6491;
+        }
+        
+        .page-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.12);
+        }
+        
+        .page-card h3 {
+            color: #2c3e50;
+            margin-bottom: 10px;
+            font-size: 20px;
+        }
+        
+        .page-card p {
+            color: #7f8c8d;
+            margin-bottom: 20px;
+            font-size: 15px;
+        }
+        
+        .page-link {
+            display: inline-block;
+            background-color: #4a6491;
+            color: white;
+            text-decoration: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            font-weight: 600;
+            transition: background-color 0.3s;
+        }
+        
+        .page-link:hover {
+            background-color: #2c3e50;
+        }
+        
+        /* Стили для подвала */
+        footer {
+            background-color: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 20px 0;
+            margin-top: 60px;
+        }
+        
+        /* Адаптивные стили */
+        @media (max-width: 768px) {
+            .header-content {
+                flex-direction: column;
+            }
+            
+            .logo {
+                margin-bottom: 15px;
+            }
+            
+            nav ul {
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+            
+            nav ul li {
+                margin: 5px 10px;
+            }
+            
+            .welcome-section {
+                padding: 25px;
+            }
+            
+            h1 {
+                font-size: 28px;
+            }
+            
+            .pages-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container header-content">
+            <div class="logo">Навигатор<span>Сайтов</span></div>
+            <nav>
+                <ul>
+                    <li><a href="#home">Главная</a></li>
+                    <li><a href="ii.html">ii.html</a></li>
+                    <li><a href="klim.html">klim.html</a></li>
+                    <li><a href="me.html">me.html</a></li>
+                    <li><a href="Names.html">Names.html</a></li>
+                    <li><a href="test.html">test.html</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    
+    <main class="container main-content">
+        <section class="welcome-section">
+            <h1>Добро пожаловать!</h1>
+            <p class="subtitle">Это главная страница с навигационным меню для перехода ко всем страницам вашего проекта. Используйте ссылки выше или карточки ниже для навигации.</p>
+            
+            <div class="pages-grid">
+                <div class="page-card">
+                    <h3>ii.html</h3>
+                    <p>Страница ii.html - перейдите для просмотра содержимого этой страницы.</p>
+                    <a href="ii.html" class="page-link">Перейти →</a>
+                </div>
+                
+                <div class="page-card">
+                    <h3>klim.html</h3>
+                    <p>Страница klim.html - перейдите для просмотра содержимого этой страницы.</p>
+                    <a href="klim.html" class="page-link">Перейти →</a>
+                </div>
+                
+                <div class="page-card">
+                    <h3>me.html</h3>
+                    <p>Страница me.html - перейдите для просмотра содержимого этой страницы.</p>
+                    <a href="me.html" class="page-link">Перейти →</a>
+                </div>
+                
+                <div class="page-card">
+                    <h3>Names.html</h3>
+                    <p>Страница Names.html - перейдите для просмотра содержимого этой страницы.</p>
+                    <a href="Names.html" class="page-link">Перейти →</a>
+                </div>
+                
+                <div class="page-card">
+                    <h3>test.html</h3>
+                    <p>Страница test.html - перейдите для просмотра содержимого этой страницы.</p>
+                    <a href="test.html" class="page-link">Перейти →</a>
+                </div>
+                
+                <div class="page-card">
+                    <h3>CSS файлы</h3>
+                    <p>Просмотр CSS файлов: Names.css и style.css.</p>
+                    <div style="display: flex; gap: 10px;">
+                        <a href="Names.css" class="page-link">Names.css</a>
+                        <a href="style.css" class="page-link">style.css</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    
+    <footer>
+        <div class="container">
+            <p>© 2023 Навигатор сайтов. Все права защищены.</p>
+            <p>Используйте навигационное меню для перехода между страницами проекта.</p>
+        </div>
+    </footer>
+</body>
+</html>
